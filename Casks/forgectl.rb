@@ -7,15 +7,15 @@ cask "forgectl" do
     end
   end
 
-  version "0.72.0"
+  version "0.73.0"
 
   on_macos do
     on_arm do
-      sha256 "faac95673b1b12b891df6d84688d484299ce1b5cc0d07bdf17bc0ecde8acf930"
+      sha256 "5da471fcd3ddaecdbbff8e994d84f7376f57a1bb22ff7582066bb570f196df0a"
       url "https://github.com/cameronsjo/forgectl/releases/download/v#{version}/forgectl_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "968d46a977cd416a67ea475749fcce59a880140cf9281050ef0e027b9dda06b8"
+      sha256 "19eb49f8cbe9c4d432e3c10ae27ee7ecbbb5640ac0f2f2eb466c7eb9e4707a79"
       url "https://github.com/cameronsjo/forgectl/releases/download/v#{version}/forgectl_#{version}_darwin_amd64.tar.gz"
     end
   end
