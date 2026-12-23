@@ -7,21 +7,21 @@ cask "forgectl" do
     end
   end
 
-  version "0.73.0"
+  version "0.74.0"
 
   on_macos do
     on_arm do
-      sha256 "5da471fcd3ddaecdbbff8e994d84f7376f57a1bb22ff7582066bb570f196df0a"
+      sha256 "2cd986b6a2d5b63b7fdc1a3f7646c09629da9a4899d3155b38aea47f0672e3e2"
       url "https://github.com/cameronsjo/forgectl/releases/download/v#{version}/forgectl_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "19eb49f8cbe9c4d432e3c10ae27ee7ecbbb5640ac0f2f2eb466c7eb9e4707a79"
+      sha256 "43915a6a38e6821979bfc8e6578a3150785cf167b305a99eb74d031fa2335aa6"
       url "https://github.com/cameronsjo/forgectl/releases/download/v#{version}/forgectl_#{version}_darwin_amd64.tar.gz"
     end
   end
 
   name "forgectl"
-  desc "Personal tmux/dev-experience CLI for the headless workbench (supersedes the bash `s` script)"
+  desc "Personal dev-experience CLI for the headless workbench (supersedes the bash `s` script)"
   homepage "https://github.com/cameronsjo/forgectl"
 
   livecheck do
