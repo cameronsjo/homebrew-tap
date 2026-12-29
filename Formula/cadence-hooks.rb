@@ -4,13 +4,13 @@
 class CadenceHooks < Formula
   desc "Compiled enforcement hooks for cadence, git-guardrails, rules, and obsidian plugins"
   homepage "https://github.com/cameronsjo/cadence-hooks"
-  version "0.151.0"
+  version "0.152.0"
   license "BSL-1.1"
 
   on_macos do
     if Hardware::CPU.intel?
       url "https://github.com/cameronsjo/cadence-hooks/releases/download/v#{version}/cadence-hooks-v#{version}-macos-x86_64.tar.gz"
-      sha256 "168672da16cba1c39bb79d50f5aec8399e45e114c6c940eeba38bc0faef3eb27"
+      sha256 "f86b41c752027321a3e536a52c6f3b3919f9a27374febbc14462f2f957bfe44f"
 
       def install
         bin.install "cadence-hooks"
@@ -18,7 +18,7 @@ class CadenceHooks < Formula
     end
     if Hardware::CPU.arm?
       url "https://github.com/cameronsjo/cadence-hooks/releases/download/v#{version}/cadence-hooks-v#{version}-macos-aarch64.tar.gz"
-      sha256 "fc5dd9d89145c09dc14e1f81958abb0201b5e4727e420c0dfd6028161646aba8"
+      sha256 "13773bfe656cc3fbf7579858fda68e9848df959ff4ca8daee3bb76ca64d799f8"
 
       def install
         bin.install "cadence-hooks"
@@ -29,7 +29,7 @@ class CadenceHooks < Formula
   on_linux do
     if Hardware::CPU.intel? && Hardware::CPU.is_64_bit?
       url "https://github.com/cameronsjo/cadence-hooks/releases/download/v#{version}/cadence-hooks-v#{version}-linux-x86_64.tar.gz"
-      sha256 "ff232fe6d0d9961d51883ee40f8d2d1108392fd143445d283352cd5dbecde601"
+      sha256 "e807519869e8a4bd0d38f398af17a0b3daf5896a5f4c2488282e858bdde15942"
 
       def install
         bin.install "cadence-hooks"
@@ -37,7 +37,7 @@ class CadenceHooks < Formula
     end
     if Hardware::CPU.arm? && Hardware::CPU.is_64_bit?
       url "https://github.com/cameronsjo/cadence-hooks/releases/download/v#{version}/cadence-hooks-v#{version}-linux-aarch64.tar.gz"
-      sha256 "b3ec88711610fff8429ac1486ce8d3b6d555f298e4710e4fe443073ebedb7250"
+      sha256 "fd6036b47c62054cd0a20dc320924e7d7a75d70edcfe1a750a340a609dc1e8c8"
 
       def install
         bin.install "cadence-hooks"
