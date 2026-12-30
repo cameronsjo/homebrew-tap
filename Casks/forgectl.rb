@@ -4,18 +4,21 @@ cask "forgectl" do
     on_macos do
       run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/forgectl"]
       run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/forgectl-bless-helper"]
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/forgectl-desk-serve"]
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/forgectl-sessions"]
+      run "/usr/bin/xattr", args: ["-dr", "com.apple.quarantine", "{{staged_path}}/forgectl-docs"]
     end
   end
 
-  version "0.75.0"
+  version "0.76.0"
 
   on_macos do
     on_arm do
-      sha256 "16cbae11ba122279d57e91b6f360d8292b8953b375729ae70bab3809f94306f0"
+      sha256 "ca92496139e21e8ff0ba6074d04f8177ffc1e92371195e7dab24dd80c6f8326a"
       url "https://github.com/cameronsjo/forgectl/releases/download/v#{version}/forgectl_#{version}_darwin_arm64.tar.gz"
     end
     on_intel do
-      sha256 "0b84a2cb9f3bc8bda9653bf09c98e40615fefd47b5c977dfe7019587ad0e4e93"
+      sha256 "da5b47f72aeb55b346587c4aea1771251c8c77a18acb5671c154b59b701fc9fe"
       url "https://github.com/cameronsjo/forgectl/releases/download/v#{version}/forgectl_#{version}_darwin_amd64.tar.gz"
     end
   end
@@ -33,6 +36,9 @@ cask "forgectl" do
 
   binary "forgectl"
   binary "forgectl-bless-helper"
+  binary "forgectl-desk-serve"
+  binary "forgectl-sessions"
+  binary "forgectl-docs"
 
   # No zap stanza required
 end
